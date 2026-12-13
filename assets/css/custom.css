@@ -1,0 +1,252 @@
+/* =========================================================
+   Jake Steiner | Custom styles layered on top of the
+   Start Bootstrap "Resume" theme (assets/css/theme.css).
+   Change the colors and fonts here, not in theme.css.
+   ========================================================= */
+
+:root {
+    --navy: #0f2340;
+    --navy-2: #17325a;
+    --gold: #d9a441;
+    --gold-deep: #9a6a12;   /* darker gold that stays readable on white */
+    --paper: #faf8f4;
+    --ink: #1c2433;
+    --muted: #5d6779;
+    --line: #e6e1d8;
+
+    /* Bootstrap's primary color drives the sidebar background */
+    --bs-primary: #0f2340;
+    --bs-primary-rgb: 15, 35, 64;
+    --bs-link-color: #17325a;
+    --bs-link-hover-color: #9a6a12;
+    --bs-body-color: #1c2433;
+}
+
+body {
+    font-family: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+h1, h2, h3, h4, .subheading {
+    font-family: "Fraunces", Georgia, serif;
+    color: var(--navy);
+    text-transform: none;
+    letter-spacing: -0.01em;
+}
+
+/* ===== Sidebar ===== */
+#sideNav {
+    background: linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%) !important;
+}
+
+#sideNav .navbar-nav .nav-item .nav-link {
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    color: rgba(255, 255, 255, 0.72);
+    transition: color 0.15s;
+}
+
+#sideNav .navbar-nav .nav-item .nav-link:hover,
+#sideNav .navbar-nav .nav-item .nav-link.active {
+    color: var(--gold);
+}
+
+#sideNav .navbar-brand .img-profile {
+    border: 0.4rem solid rgba(217, 164, 65, 0.55);
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+}
+
+.sidebar-name {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.05rem;
+}
+
+.sidebar-note {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 0.78rem;
+    margin-top: 1.25rem;
+}
+
+@media (min-width: 992px) {
+    .sidebar-note { display: block; }
+}
+
+/* ===== Sections ===== */
+.resume-section h1 {
+    font-size: clamp(3rem, 8vw, 5.4rem);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.resume-section h1 .text-primary { color: var(--gold-deep) !important; }
+
+.resume-section h2 {
+    font-size: clamp(2.2rem, 5vw, 3rem);
+    font-weight: 600;
+    margin-bottom: 2.5rem !important;
+    position: relative;
+}
+
+/* Small gold rule under each section heading */
+.resume-section h2::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 4px;
+    margin-top: 12px;
+    border-radius: 2px;
+    background: var(--gold);
+}
+
+.resume-section h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.subheading {
+    font-size: 1.1rem !important;
+    font-weight: 500;
+    color: var(--muted);
+}
+
+.eyebrow {
+    color: var(--gold-deep);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+}
+
+.lead { color: var(--ink); max-width: 46rem; }
+
+hr { border-color: var(--line); opacity: 1; }
+
+.date-pill {
+    display: inline-block;
+    white-space: nowrap;
+    background: #fff;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.entry ul { padding-left: 1.1rem; margin-bottom: 0; }
+.entry li { margin-bottom: 0.35rem; }
+
+/* ===== Social icons ===== */
+.social-icons .social-icon {
+    background-color: var(--navy);
+    height: 3rem;
+    width: 3rem;
+    font-size: 1.2rem;
+    margin-right: 0.9rem;
+    text-decoration: none;
+    transition: background-color 0.15s, transform 0.15s;
+}
+
+.social-icons .social-icon:hover,
+.social-icons .social-icon:focus-visible {
+    background-color: var(--gold-deep);
+    transform: translateY(-2px);
+}
+
+.contact-line a { color: var(--navy-2); }
+
+/* ===== Skill cards ===== */
+.skill-group {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.4rem 1.5rem;
+    height: 100%;
+}
+
+.skill-group h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.9rem;
+}
+
+.skill-group h3 i { color: var(--gold-deep); margin-right: 0.4rem; }
+
+.tag {
+    display: inline-block;
+    background: #f1ede5;
+    color: var(--ink);
+    border-radius: 8px;
+    padding: 0.3rem 0.7rem;
+    margin: 0 0.35rem 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+/* ===== Project cards ===== */
+.project-card {
+    display: block;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.5rem;
+    height: 100%;
+    color: var(--ink);
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+    transform: translateY(-3px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 28px rgba(15, 35, 64, 0.1);
+    color: var(--ink);
+}
+
+.project-card .icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--navy);
+    color: var(--gold);
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.project-card h3 { font-size: 1.25rem; }
+.project-card p { color: var(--muted); margin-bottom: 0.8rem; }
+.project-card .go { color: var(--navy-2); font-weight: 600; font-size: 0.92rem; }
+
+/* Marks content Jake still needs to fill in. Remove before publishing. */
+.needs-info {
+    border: 2px dashed #d58b2a;
+    background: #fff7ea;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    color: #7a4b07;
+    font-size: 0.92rem;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 2rem 3rem 2.5rem;
+}
+
+@media (max-width: 991.98px) {
+    .site-footer { padding: 2rem 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* The theme makes every section fill the screen. Shorter sections read better. */
+@media (min-width: 768px) {
+    section.resume-section { min-height: auto; padding-top: 6rem; padding-bottom: 6rem; }
+    section.resume-section#about { min-height: 100vh; }
+}
