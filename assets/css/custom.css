@@ -220,6 +220,9 @@ hr { border-color: var(--line); opacity: 1; }
 .project-card p { color: var(--muted); margin-bottom: 0.8rem; }
 .project-card .go { color: var(--navy-2); font-weight: 600; font-size: 0.92rem; }
 
+.honors-list li { margin-bottom: 0.9rem; font-size: 1.05rem; }
+.honors-list .fa-li { color: var(--gold-deep); }
+
 /* Marks content Jake still needs to fill in. Remove before publishing. */
 .needs-info {
     border: 2px dashed #d58b2a;
