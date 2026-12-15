@@ -1,0 +1,717 @@
+/* Styles for my Utah Jazz Draft Tracker */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172b3a;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Top navigation */
+.site-header {
+    background-color: #071d35;
+    color: white;
+    padding: 18px 5%;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #65b7e8;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #65b7e8;
+}
+
+/* Main opening section */
+.hero {
+    min-height: 570px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    color: white;
+    background: linear-gradient(120deg, #071d35, #164b78);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #55b5e8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    margin: 15px 0;
+    font-size: 58px;
+    line-height: 1.05;
+}
+
+.hero h1 span {
+    color: #65b7e8;
+}
+
+.hero-description {
+    max-width: 550px;
+    font-size: 18px;
+    color: #e0edf6;
+}
+
+.primary-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 13px 20px;
+    background-color: #65b7e8;
+    color: #071d35;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.primary-button:hover {
+    background-color: white;
+    text-decoration: none;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.hero-stats div {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-stats strong {
+    font-size: 25px;
+}
+
+.hero-stats span {
+    color: #c5d8e8;
+    font-size: 12px;
+}
+
+/* Simple mountain and basketball artwork */
+.hero-art {
+    width: 360px;
+    height: 300px;
+    position: relative;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background: linear-gradient(#75bce5, #d9edf7);
+}
+
+.mountain {
+    position: absolute;
+    bottom: 0;
+    width: 0;
+    height: 0;
+    border-left: 190px solid transparent;
+    border-right: 190px solid transparent;
+}
+
+.mountain-back {
+    left: -70px;
+    border-bottom: 210px solid #416f91;
+}
+
+.mountain-front {
+    right: -100px;
+    border-bottom: 160px solid #173f62;
+}
+
+.basketball {
+    position: absolute;
+    top: 35px;
+    right: 45px;
+    font-size: 65px;
+}
+
+.art-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* General section layout */
+.section-container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 75px 35px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    margin: 8px 0;
+    color: #102d49;
+    font-size: 36px;
+}
+
+.section-heading > p:last-child {
+    color: #526779;
+}
+
+.intro {
+    max-width: 900px;
+}
+
+.intro p {
+    font-size: 17px;
+    color: #405467;
+}
+
+.intro img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 5px;
+}
+
+.section-light {
+    background-color: #f0f6fa;
+    max-width: none;
+}
+
+.section-light > .section-heading,
+.section-light > .draft-grid,
+.section-light > .trade-card {
+    max-width: 1080px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Draft pick cards */
+.draft-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.draft-card {
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #d8e3eb;
+    border-radius: 8px;
+}
+
+.featured-card {
+    border-top: 5px solid #278bc5;
+}
+
+.year-label,
+.player-year {
+    color: #278bc5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.draft-card h3 {
+    color: #102d49;
+    margin-top: 10px;
+}
+
+.draft-card ol {
+    padding-left: 20px;
+}
+
+.draft-card ul {
+    padding-left: 20px;
+    color: #526779;
+    font-size: 14px;
+}
+
+.small-note {
+    color: #667887;
+    font-size: 13px;
+}
+
+/* Player cards */
+.player-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.player-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #d8e3eb;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.player-number {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    color: white;
+    background-color: #123e63;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.player-info h3 {
+    margin: 5px 0;
+    color: #102d49;
+}
+
+.player-info p {
+    margin: 3px 0 10px;
+    color: #526779;
+}
+
+.team-tag {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 4px;
+    color: #12547d;
+    background-color: #dceefa;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.team-tag.traded {
+    color: #5b536d;
+    background-color: #ece9f3;
+}
+
+/* Trade information */
+.trade-card {
+    margin-bottom: 25px;
+    padding: 28px;
+    border: 1px solid #d8e3eb;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.trade-header span {
+    color: #278bc5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.trade-header h3 {
+    margin: 8px 0;
+    color: #102d49;
+    font-size: 24px;
+}
+
+.trade-header p,
+.trade-explanation {
+    color: #526779;
+}
+
+.trade-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 22px 0;
+}
+
+.trade-columns > div {
+    padding: 18px;
+    background-color: #f0f6fa;
+    border-radius: 6px;
+}
+
+.trade-columns h4 {
+    color: #176b9c;
+    margin-top: 0;
+}
+
+/* Timeline */
+.timeline {
+    max-width: 850px;
+    margin: auto;
+    padding-left: 25px;
+    border-left: 3px solid #65b7e8;
+}
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 28px 25px;
+}
+
+.timeline-item:before {
+    content: "";
+    position: absolute;
+    left: -34px;
+    top: 4px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #278bc5;
+}
+
+.timeline-item span {
+    color: #278bc5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.timeline-item h3 {
+    margin: 5px 0;
+    color: #102d49;
+}
+
+.timeline-item p {
+    margin: 0;
+    color: #526779;
+}
+
+.final-event {
+    border-radius: 6px;
+    background-color: #edf6fb;
+    padding-top: 15px;
+    padding-bottom: 18px;
+}
+
+/* NBA lottery rules section */
+.rules-section {
+    padding: 70px 0;
+    color: white;
+    background-color: #0b2945;
+}
+
+.rules-section .section-heading h2,
+.rules-section .section-heading > p:last-child {
+    color: white;
+}
+
+.rule-highlight {
+    margin: 35px 0;
+    padding: 35px;
+    border-left: 6px solid #65b7e8;
+    background-color: #143c5d;
+}
+
+.rule-highlight span {
+    color: #8fd0f2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.rule-highlight strong {
+    display: block;
+    margin: 15px 0;
+    color: #ffffff;
+    font-size: 38px;
+    line-height: 1.15;
+}
+
+.rule-highlight p {
+    max-width: 700px;
+    color: #d8e6f0;
+}
+
+.rules-section .subheading {
+    color: white;
+    margin-top: 35px;
+}
+
+.lottery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0 35px;
+}
+
+.lottery-card {
+    padding: 20px;
+    border-radius: 7px;
+    background-color: #143c5d;
+}
+
+.lottery-card strong {
+    color: #65b7e8;
+    font-size: 40px;
+}
+
+.lottery-card h4 {
+    margin: 5px 0;
+    color: white;
+}
+
+.lottery-card p {
+    color: #d8e6f0;
+    font-size: 14px;
+}
+
+.additional-rules {
+    padding: 25px;
+    color: #17324a;
+    background-color: #eaf4fa;
+    border-radius: 7px;
+}
+
+.additional-rules h3 {
+    margin-top: 0;
+}
+
+.utah-impact {
+    margin-top: 35px;
+    padding: 30px;
+    color: #17324a;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.utah-impact h3 {
+    color: #102d49;
+}
+
+.pick-comparison {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 12px;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.pick-comparison div:not(.arrow) {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.pick-comparison span {
+    color: #278bc5;
+    font-weight: bold;
+}
+
+.pick-comparison strong {
+    color: #102d49;
+    font-size: 25px;
+}
+
+.pick-comparison small {
+    color: #526779;
+}
+
+.pick-comparison .arrow {
+    color: #278bc5;
+    font-size: 25px;
+}
+
+.pick-comparison .restricted-pick strong {
+    color: #b34a4a;
+}
+
+/* Video and Tableau */
+.video-container,
+.tableau-container {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: #e5edf3;
+    border-radius: 8px;
+}
+
+.video-container {
+    aspect-ratio: 16 / 9;
+}
+
+.tableau-container {
+    height: 650px;
+}
+
+.video-container iframe,
+.tableau-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Footer */
+.site-footer {
+    padding: 50px 25px;
+    color: #dce8f1;
+    background-color: #071d35;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.footer-content > p {
+    color: #b9cbd9;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.footer-links a,
+.sources a {
+    color: #8fd0f2;
+}
+
+.sources {
+    margin: 25px auto;
+}
+
+.sources h3 {
+    color: white;
+}
+
+.sources a {
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+/* Make the page fit smaller screens */
+@media (max-width: 850px) {
+    .nav-container {
+        flex-direction: column;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 60px 7%;
+    }
+
+    .hero-art {
+        max-width: 100%;
+    }
+
+    .draft-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .lottery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-stats {
+        gap: 18px;
+    }
+
+    .hero-art {
+        width: 100%;
+        height: 230px;
+    }
+
+    .section-container {
+        padding: 50px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .draft-grid,
+    .player-grid,
+    .trade-columns,
+    .lottery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pick-comparison {
+        flex-wrap: wrap;
+    }
+
+    .pick-comparison .arrow {
+        font-size: 18px;
+    }
+
+    .rule-highlight strong {
+        font-size: 30px;
+    }
+
+    .tableau-container {
+        height: 500px;
+    }
+}
