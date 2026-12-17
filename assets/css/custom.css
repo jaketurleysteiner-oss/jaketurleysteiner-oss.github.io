@@ -253,3 +253,13 @@ hr { border-color: var(--line); opacity: 1; }
     section.resume-section { min-height: auto; padding-top: 6rem; padding-bottom: 6rem; }
     section.resume-section#about { min-height: 100vh; }
 }
+
+/* Phone menu without JavaScript: the hidden checkbox opens and closes the menu */
+.nav-toggle-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.navbar-toggler { cursor: pointer; }
+.nav-toggle-input:checked ~ .navbar-collapse { display: block; }
+.nav-toggle-input:focus-visible + .navbar-toggler { box-shadow: 0 0 0 0.2rem rgba(217, 164, 65, 0.6); }
